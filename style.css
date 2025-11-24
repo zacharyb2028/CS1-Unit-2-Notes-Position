@@ -1,1 +1,21 @@
+img {
+    width: 200px;
+    height: 200px;
+}
 
+/* ABSOLUTE positioning is like setting coordinates
+ * Takes the element out of the "normal flow" 
+ * Then you set distance from sides of the page
+ * Either top/left or bottom/right
+*/
+#absolute {
+    position:absolute;
+    top: 285px;
+    left:230px;
+}
+
+#fixed {
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+}
