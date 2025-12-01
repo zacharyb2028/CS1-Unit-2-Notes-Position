@@ -10,12 +10,35 @@ img {
 */
 #absolute {
     position:absolute;
-    top: 285px;
-    left:230px;
+    top: 295px;
+    left:380px;
+    z-index:10;
 }
-
+/* FIXED positioning keeps the element in the same place while scrolling */
 #fixed {
     position: fixed;
     bottom: 0px;
     right: 0px;
+}
+/* setting display to "inline-block" makes the div fit perfectly around your img*/
+#container {
+    background:cornflowerblue;
+    display:inline-block;
+}
+/* STICKY positioning is like fixed, but only sticks there when you scroll to it */
+#sticky {
+    position:sticky;
+    left:0px;
+    top:10px;
+}
+
+body {
+    height:1000px;
+}
+/* RELATIVE positioning lets you nudge an element from its normal position on the page (moves) it relative on the static spot) */
+
+#relative {
+    position:relative;
+    left: 15px;
+    top: -25px;
 }
